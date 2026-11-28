@@ -186,6 +186,10 @@ void menugraff(){
     inisialisasi();
     int user;
 
+    cout << "\n===========================================" << endl;
+    cout << "===== SELAMAT DATANG DI MATERI GRAFF ======" << endl;
+    cout << "===========================================\n" << endl;
+
     cout << "\n=== STUDI KASUS GRAFF : MEMBANTU KANG KURIR PAKET ===" << endl;
     cout << "\nTerdapat seorang kurir paket yang masih kebingungan\nuntuk mencari daerah terdekat dari gudang dan daerah\nyang saling berdekat-dekatan guna efisiensi pengiriman\npaket (Agar hemat bensin dan waktu). Program Graff ini\ndapat membantu kang kurir untuk mencari jarak terdekat" << endl;
         

@@ -32,6 +32,11 @@ bool validasi(int n, int r){
 
 void mainkombinatorial(){
     int n, r, user;
+
+    cout << "\n==================================================" << endl;
+    cout << "===== SELAMAT DATANG DI MATERI KOMBINATORIAL =====" << endl;
+    cout << "==================================================\n" << endl;
+
     do {
         cout << "\n===== KALKULATOR KOMBINATORIAL =====" << endl;
         cout << "[1] FAKTORIAL" << endl;

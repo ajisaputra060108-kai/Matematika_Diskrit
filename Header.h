@@ -4,5 +4,6 @@
 void menugraff();
 void mainhimpunan();
 void mainkombinatorial();
+void mainlogika();
 
 #endif

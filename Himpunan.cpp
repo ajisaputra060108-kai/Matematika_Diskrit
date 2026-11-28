@@ -74,12 +74,14 @@ void himpunan(int a1[], int b1[], int sizeA, int sizeB){
 void mainhimpunan() {
     int a, b;
     char pilih;
-    do {
-        cout << "===========================================" << endl;
-        cout << "==== SELAMAT DATANG DI MATERI HIMPUNAN ====" << endl;
-        cout << "===========================================" << endl;
 
+    cout << "===========================================" << endl;
+    cout << "==== SELAMAT DATANG DI MATERI HIMPUNAN ====" << endl;
+    cout << "===========================================\n" << endl;
+
+    do {
         // INPUT JUMLAH ANGGOTA ========================================================
+        cout << "==== INPUT ANGGOTA HIMPUNAN ====" << endl;
         cout << "SILAHKAN MASUKKAN JUMLAH ANGGOTA" << endl;
         cout << "Jumlah anggota himpunan A : ";
         cin >> a;
