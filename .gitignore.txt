@@ -1,7 +1,0 @@
-*.exe
-*.out
-*.o
-*.obj
-*.layout
-*.depend
-build/
