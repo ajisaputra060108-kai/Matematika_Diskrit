@@ -30,7 +30,7 @@ void tambahdaerah(){
     string nama;
     cin.ignore();
     while (true) {
-        cout << "Masukkan Nama Daerah\t: ";
+        cout << "Masukkan Nama Daerah (Lalu enter)\t: ";
         getline(cin, nama);
 
         if (caridaerah(nama) != -1){
@@ -58,12 +58,12 @@ void tambahjalan(){
     string asal, tujuan;
     int km;
 
-    cout << "Daerah asal\t: ";
+    cout << "Daerah asal (Lalu enter)\t: ";
     cin.ignore();
     getline(cin, asal);
-    cout << "Daerah Tujuan\t: ";
+    cout << "Daerah Tujuan (Lalu enter)\t: ";
     getline(cin, tujuan);
-    cout << "Jarak tujuan (km)\t: ";
+    cout << "Jarak tujuan (km) (Lalu enter)\t: ";
     cin >> km;
 
     int a = caridaerah(asal);
@@ -203,7 +203,7 @@ void menugraff(){
         cout << "[5] Bobot Terkecil" << endl;
         cout << "[0] Keluar" << endl;
         cout << "==============================" << endl;
-        cout << "[>] Silahkan pilih         : ";
+        cout << "[>] Silahkan pilih lalu enter : ";
         cin >> user;
         cout << "==============================\n" << endl;
 

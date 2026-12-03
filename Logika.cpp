@@ -8,6 +8,7 @@ char logic(bool x){
     return x ? 'T' : 'F'; 
 }
 
+
 void mainlogika(){
     // DEKLARASI VARIABEL-VARIABEL YANG INGIN DI GUNAKAN
     bool T = true, F = false;
@@ -15,20 +16,20 @@ void mainlogika(){
     char jawab;
                 
     do {
-        cout << "\n=========================================" << endl;
-        cout << "==== SELAMAT DATANG DI MATERI LOGIKA ====" << endl;
-        cout << "=========================================" << endl;
+        cout << "\n==============================================" << endl;
+        cout << "======= SELAMAT DATANG DI MATERI LOGIKA ======" << endl;
+        cout << "==============================================" << endl;
         cout << "Ket : T = True\t F = False" << endl;
-        cout << "-----------------------------------------" << endl;
+        cout << "----------------------------------------------" << endl;
         cout << "Operator :" << endl;
         cout << "^\t= AND" << endl;
         cout << "v\t= OR" << endl;
         cout << "XOR\t= Atau tapi bukan keudanya" << endl;
         cout << "~\t= not" << endl;
-        cout << "=========================================" << endl;
-        cout << "Masukkan jumlah preposisi (2/3) : ";
+        cout << "==============================================" << endl;
+        cout << "Masukkan jumlah preposisi (2/3) Lalu enter : ";
         cin >> preposisi;
-        cout << "=========================================\n" << endl;   
+        cout << "==============================================\n" << endl;   
         switch (preposisi){
             // CONTOH TABEL LOGIKA JIKA JUMLAH PREPOSISI 2 =============================
             case 2:{ 
@@ -90,7 +91,7 @@ void mainlogika(){
                 cout << "Tolong hanya memilih opsi yang ada" << endl;
                 break;
         }
-        cout << "Ingin ganti materi? [Y/n] : "; // OPSI INGIN KELUAR =============================================
+        cout << "Ingin ganti materi? [Y/n] lalu enter : "; // OPSI INGIN KELUAR =============================================
         cin >> jawab;
     } while (jawab != 'Y' && jawab != 'y');
 }

@@ -38,16 +38,16 @@ void mainkombinatorial(){
     cout << "==================================================\n" << endl;
 
     do {
-        cout << "\n===== KALKULATOR KOMBINATORIAL =====" << endl;
+        cout << "\n======== KALKULATOR KOMBINATORIAL ========" << endl;
         cout << "[1] FAKTORIAL" << endl;
         cout << "[2] KOMBINASI" << endl;
         cout << "[3] PERMUTASI" << endl;
         cout << "[4] STUDI KASUS" << endl;
         cout << "[0] KELUAR" << endl;
-        cout << "====================================" << endl;
-        cout << "[>] Masukkan pilihan anda        : ";
+        cout << "==========================================" << endl;
+        cout << "[>] Masukkan pilihan anda (Lalu enter) : ";
         cin >> user;
-        cout << "====================================" << endl;
+        cout << "==========================================" << endl;
 
         if (cin.fail()){
             cin.clear();
@@ -57,8 +57,8 @@ void mainkombinatorial(){
 
         switch (user){
             case 1: 
-                cout << "=== FAKTORIAL ===" << endl;
-                cout << "Masukkan angka : ";
+                cout << "====== FAKTORIAL ======" << endl;
+                cout << "Masukkan angka lalu enter : ";
                 cin >> n;
 
                 if (n < 0 || n > 20){
@@ -70,9 +70,9 @@ void mainkombinatorial(){
 
             case 2: 
                 cout << "=== KOMBINASI ===" << endl;
-                cout << "Jumlah seluruh objek : ";
+                cout << "Jumlah seluruh objek (Lalu enter) : ";
                 cin >> n;
-                cout << "Jumlah objek yang ingin di ambil : ";
+                cout << "Jumlah objek yang ingin di ambil (Lalu enter) : ";
                 cin >> r;
 
                 if (!validasi(n, r)){
@@ -84,9 +84,9 @@ void mainkombinatorial(){
 
             case 3: 
                  cout << "=== PERMUTASI ===" << endl;
-                cout << "Jumlah seluruh objek : ";
+                cout << "Jumlah seluruh objek (Lalu enter) : ";
                 cin >> n;
-                cout << "Jumlah objek yang ingin di ambil : ";
+                cout << "Jumlah objek yang ingin di ambil (Lalu enter) : ";
                 cin >> r;
 
                 if (!validasi(n, r)){
@@ -98,9 +98,9 @@ void mainkombinatorial(){
             
             case 4:
                 cout << "\n=== STUDI KASUS : PEMILIHAN PANITIA ===" << endl;
-                cout << "[>] Jumlah anggota organisasi : ";
+                cout << "[>] Jumlah anggota organisasi (Lalu enter) : ";
                 cin >> n;
-                cout << "[>] Jumlah posisi/panitia : ";
+                cout << "[>] Jumlah posisi/panitia (Lalu enter) : ";
                 cin >> r;
 
                 if (!validasi(n, r)){

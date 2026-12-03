@@ -18,7 +18,7 @@ int main(){
         cout << "[4] GRAFF                   ||" << endl;
         cout << "[X] KELUAR                  ||" << endl;
         cout << "==============================" << endl;
-        cout << "|>|PILIHAN                : ";
+        cout << "|>|PILIH LALU ENTER        : ";
         cin >>user;
         cout << "==============================" << endl;
         cout << endl;

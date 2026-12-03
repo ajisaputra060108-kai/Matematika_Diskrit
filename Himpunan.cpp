@@ -83,9 +83,9 @@ void mainhimpunan() {
         // INPUT JUMLAH ANGGOTA ========================================================
         cout << "==== INPUT ANGGOTA HIMPUNAN ====" << endl;
         cout << "SILAHKAN MASUKKAN JUMLAH ANGGOTA" << endl;
-        cout << "Jumlah anggota himpunan A : ";
+        cout << "Jumlah anggota himpunan A (Jika sudah klik enter) : ";
         cin >> a;
-        cout << "Jumlah anggota himpunan B : ";
+        cout << "Jumlah anggota himpunan B (Jika sudah klik enter) : ";
         cin >> b;
         cout << "===========================================" << endl;
 
@@ -97,6 +97,7 @@ void mainhimpunan() {
 
         // ISI ANGGOTA HIMPUNAN A ========================================================
         cout << "== PENGISIAN ANGGOTA HIMPUNAN A ==" << endl;
+        cout << "(Klik enter jika sudah mengisi)" << endl;
         for (int i=0; i < a; i++){
             cout << "Anggota ke-" << i+1 << " : ";
             cin>>HimpunanA[i];
@@ -126,7 +127,7 @@ void mainhimpunan() {
 
         while (true) {
             cout << "\n=========================================" << endl;
-            cout << "[>] INGIN GANTI MATERI? (Y/n)  : ";
+            cout << "[>] INGIN GANTI MATERI? (Y/n, lalu enter)  : ";
             cin >> pilih;
             cout << "=========================================" << endl;
             if (pilih == 'Y' || pilih == 'y'){
